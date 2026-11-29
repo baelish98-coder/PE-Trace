@@ -1,16 +1,16 @@
 {
  "app": "PE-Trace",
  "version": "1.0.0",
- "generated_at": "2026-11-21T21:56:41+08:00",
- "elapsed_sec": 130.5,
- "as_of": "2026-11-20",
+ "generated_at": "2026-11-29T20:41:19+08:00",
+ "elapsed_sec": 223.1,
+ "as_of": "2026-11-27",
  "freshness": {
-  "previous_as_of": "2026-11-19",
-  "previous_generated_at": "2026-11-19T21:01:07+08:00",
+  "previous_as_of": "2026-11-20",
+  "previous_generated_at": "2026-11-21T21:56:41+08:00",
   "advanced": true,
   "note": "as_of 是各序列最新观测日；advanced=false 表示本次运行未取得更新的数据（非交易日、上游未更新，或抓取失败），不等于运行失败。",
   "cache_max_age_hours": 6.0,
-  "stale_responses": 10,
+  "stale_responses": 11,
   "stale_urls": [
    "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000925&startDate=20040101&endDate=20500101",
    "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000925&startDate=20040101&endDate=20500101",
@@ -21,7 +21,8 @@
    "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931087&startDate=20040101&endDate=20500101",
    "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931087&startDate=20040101&endDate=20500101",
    "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H11136&startDate=20040101&endDate=20500101",
-   "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H11136&startDate=20040101&endDate=20500101"
+   "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H11136&startDate=20040101&endDate=20500101",
+   "https://www.multpl.com/s-p-500-pe-ratio/table/by-month"
   ]
  },
  "counts": {
@@ -37,10 +38,10 @@
  "counts_note": "ok=有页面数据(含仅点位)；with_pe=有PE序列；with_price=有点位；no_pe=无公开PE源；price_only=仅点位无PE",
  "http": {
   "hit": 14,
-  "miss": 130,
-  "error": 3,
+  "miss": 129,
+  "error": 4,
   "skipped": 0,
-  "stale": 10
+  "stale": 11
  },
  "regions": [
   "中国A股",
@@ -139,17 +140,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -167,8 +168,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -185,9 +186,9 @@
      "series_id": "danjuan",
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
-     "n": 469,
+     "n": 470,
      "first": "2017-10-23",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -205,17 +206,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -224,7 +225,7 @@
      "source": "legulegu:rolling_pe",
      "n": 263,
      "first": "2005-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -241,9 +242,9 @@
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -252,7 +253,7 @@
      "source": "legulegu:rolling_pe",
      "n": 193,
      "first": "2010-11-30",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -270,17 +271,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -289,7 +290,7 @@
      "source": "legulegu:rolling_pe",
      "n": 263,
      "first": "2005-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -307,17 +308,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -326,7 +327,7 @@
      "source": "legulegu:rolling_pe",
      "n": 263,
      "first": "2005-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -344,17 +345,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -363,7 +364,7 @@
      "source": "legulegu:rolling_pe",
      "n": 247,
      "first": "2006-05-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -381,17 +382,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3496,
+     "n": 3501,
      "first": "2012-06-29",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -400,7 +401,7 @@
      "source": "legulegu:rolling_pe",
      "n": 146,
      "first": "2014-10-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -418,17 +419,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -437,7 +438,7 @@
      "source": "legulegu:rolling_pe",
      "n": 239,
      "first": "2007-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -454,9 +455,9 @@
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     },
     {
@@ -465,7 +466,7 @@
      "source": "legulegu:rolling_pe",
      "n": 239,
      "first": "2007-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -483,17 +484,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 515,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 2798,
+     "n": 2803,
      "first": "2015-05-20",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -511,17 +512,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -539,17 +540,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -567,17 +568,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -595,17 +596,17 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
      "series_id": "csindex",
      "label": "中证官方(日频)",
      "source": "csindex:pe_ttm",
-     "n": 3676,
+     "n": 3681,
      "first": "2011-06-28",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -624,7 +625,7 @@
      "source": "legulegu:rolling_pe",
      "n": 206,
      "first": "2009-10-30",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -642,8 +643,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -661,8 +662,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -680,8 +681,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -708,8 +709,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -727,8 +728,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -746,7 +747,7 @@
      "source": "legulegu:rolling_pe",
      "n": 260,
      "first": "2005-04-29",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -764,8 +765,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -774,7 +775,7 @@
      "source": "legulegu:rolling_pe",
      "n": 207,
      "first": "2009-09-30",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -792,8 +793,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -811,8 +812,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -821,7 +822,7 @@
      "source": "legulegu:rolling_pe",
      "n": 263,
      "first": "2005-01-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "月"
     }
    ],
@@ -838,9 +839,9 @@
      "series_id": "danjuan",
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
-     "n": 356,
+     "n": 357,
      "first": "2019-12-31",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -866,9 +867,9 @@
      "series_id": "danjuan",
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
-     "n": 398,
+     "n": 399,
      "first": "2019-03-20",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -897,8 +898,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -927,8 +928,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -946,8 +947,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -964,9 +965,9 @@
      "series_id": "danjuan",
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
-     "n": 327,
+     "n": 328,
      "first": "2020-07-27",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -984,8 +985,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 515,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1005,8 +1006,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1023,9 +1024,9 @@
      "series_id": "danjuan",
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
-     "n": 413,
+     "n": 414,
      "first": "2018-11-21",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1045,8 +1046,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     },
     {
@@ -1073,8 +1074,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1092,8 +1093,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 515,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1111,8 +1112,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 516,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1130,8 +1131,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 514,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1148,9 +1149,9 @@
      "series_id": "price_only",
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:us",
-     "n": 5761,
+     "n": 5765,
      "first": "2004-01-02",
-     "last": "2026-11-20",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1170,8 +1171,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 515,
-     "first": "2016-11-21",
-     "last": "2026-11-20",
+     "first": "2016-11-28",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1189,8 +1190,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-14",
-     "last": "2026-11-20",
+     "first": "2022-12-21",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1210,8 +1211,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-29",
-     "last": "2026-11-20",
+     "first": "2023-01-05",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1231,8 +1232,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-22",
-     "last": "2026-11-20",
+     "first": "2022-12-30",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1252,8 +1253,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-07",
-     "last": "2026-11-20",
+     "first": "2022-12-14",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1273,8 +1274,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-22",
-     "last": "2026-11-20",
+     "first": "2022-12-30",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1294,8 +1295,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-30",
-     "last": "2026-11-20",
+     "first": "2023-01-06",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1315,8 +1316,8 @@
      "label": "蛋卷(周频)",
      "source": "danjuan:pe_history",
      "n": 548,
-     "first": "2016-11-20",
-     "last": "2026-11-20",
+     "first": "2016-11-27",
+     "last": "2026-11-27",
      "freq": "周"
     }
    ],
@@ -1334,8 +1335,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-10-04",
-     "last": "2026-11-20",
+     "first": "2022-10-12",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1355,8 +1356,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-11-08",
-     "last": "2026-11-20",
+     "first": "2022-11-14",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1376,8 +1377,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-12-20",
-     "last": "2026-11-20",
+     "first": "2022-12-29",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],
@@ -1397,8 +1398,8 @@
      "label": "仅指数点位（无PE源）",
      "source": "price:sina:gi",
      "n": 1000,
-     "first": "2022-10-27",
-     "last": "2026-11-20",
+     "first": "2022-11-03",
+     "last": "2026-11-27",
      "freq": "日"
     }
    ],

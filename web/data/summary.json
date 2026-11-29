@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T21:56:41+08:00",
+ "generated_at": "2026-11-29T20:41:19+08:00",
  "partial": false,
  "rows": [
   {
@@ -13,18 +13,18 @@
    "note": "沪深300价值风格",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 9.77,
-   "current_price": 5253.41,
+   "last": "2026-11-27",
+   "current_pe": 9.62,
+   "current_price": 5203.02,
    "price_start": 2890.91,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 99.95874587458746,
+   "primary_pct": 99.29867986798679,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -33,33 +33,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 99.79423868312757,
+     "pct": 97.32510288065843,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 99.93131868131869,
+     "pct": 98.83241758241759,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 99.95874587458746,
+     "pct": 99.29867986798679,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 84.93827160493828,
+     "pct": 83.9506172839506,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 80.30467899891185,
+     "pct": 78.56560717196413,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -82,52 +82,52 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 9.546,
-   "current_price": 5362.61,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 9.596,
+   "current_price": 5489.798,
    "price_start": 4324.257,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 2401,
+   "price_n": 2406,
    "primary_window": "5年",
-   "primary_pct": 59.10852713178295,
+   "primary_pct": 60.27131782945736,
    "primary_band": {
-    "label": "中性",
-    "color": "#c9a227",
-    "lo": 40,
-    "hi": 60
+    "label": "偏高",
+    "color": "#e07b39",
+    "lo": 60,
+    "hi": 80
    },
    "windows": {
     "1年": {
-     "pct": 18.269230769230766,
+     "pct": 20.192307692307693,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 50.0,
+     "pct": 51.27388535031847,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 59.10852713178295,
+     "pct": 60.27131782945736,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 46.60852713178294,
+     "pct": 47.77131782945737,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 46.60852713178294,
+     "pct": 47.77131782945737,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -146,18 +146,18 @@
    "note": "MSCI中国指数（价格以 MCHI ETF 代理）",
    "series_label": "蛋卷(周频)",
    "source": "danjuan:pe_history",
-   "n": 469,
+   "n": 470,
    "freq": "周",
    "first": "2017-10-23",
-   "last": "2026-11-20",
-   "current_pe": 13.326,
-   "current_price": 46.02,
+   "last": "2026-11-27",
+   "current_pe": 13.552,
+   "current_price": 47.98,
    "price_start": 64.89,
    "price_source": "sina:us",
    "price_note": "ETF代理：MCHI（iShares MSCI中国ETF）",
-   "price_n": 2718,
+   "price_n": 2722,
    "primary_window": "5年",
-   "primary_pct": 64.92248062015504,
+   "primary_pct": 68.4108527131783,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -166,33 +166,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 6.730769230769231,
+     "pct": 14.423076923076922,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 53.18471337579618,
+     "pct": 57.64331210191082,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 64.92248062015504,
+     "pct": 68.4108527131783,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 60.23454157782516,
+     "pct": 63.72340425531915,
      "sufficient": true,
-     "n": 469,
+     "n": 470,
      "start": "2017-10-23"
     },
     "全历史": {
-     "pct": 60.23454157782516,
+     "pct": 63.72340425531915,
      "sufficient": true,
-     "n": 469,
+     "n": 470,
      "start": "2017-10-23"
     }
    },
@@ -212,18 +212,18 @@
    "note": "沪市大盘",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 12.15,
-   "current_price": 8983.526,
+   "last": "2026-11-27",
+   "current_pe": 12.21,
+   "current_price": 9142.756,
    "price_start": 6413.479,
    "price_source": "sina:cn",
    "price_note": null,
    "price_n": 6000,
    "primary_window": "5年",
-   "primary_pct": 84.44719471947195,
+   "primary_pct": 86.3036303630363,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -232,33 +232,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 46.70781893004115,
+     "pct": 57.20164609053497,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 74.6565934065934,
+     "pct": 77.60989010989012,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 84.44719471947195,
+     "pct": 86.3036303630363,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 64.8971193415638,
+     "pct": 66.72839506172839,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 69.66811751904244,
+     "pct": 70.8910622113556,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -280,18 +280,18 @@
    "note": "沪市中小盘",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 19.1,
-   "current_price": 5583.39,
+   "last": "2026-11-27",
+   "current_pe": 19.7,
+   "current_price": 5801.52,
    "price_start": 4047.81,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5559,
+   "price_n": 5564,
    "primary_window": "5年",
-   "primary_pct": 72.89603960396039,
+   "primary_pct": 73.76237623762376,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -300,33 +300,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.205761316872428,
+     "pct": 2.674897119341564,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 54.876373626373635,
+     "pct": 56.31868131868132,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 72.89603960396039,
+     "pct": 73.76237623762376,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 60.34979423868313,
+     "pct": 62.160493827160494,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 41.471708378672474,
+     "pct": 45.62618853572399,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -347,18 +347,18 @@
    "note": "沪市超大盘蓝筹",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 12.1,
-   "current_price": 2785.92,
+   "last": "2026-11-27",
+   "current_pe": 12.11,
+   "current_price": 2834.68,
    "price_start": 1993.72,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5559,
+   "price_n": 5564,
    "primary_window": "5年",
-   "primary_pct": 96.16336633663366,
+   "primary_pct": 96.32838283828383,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -367,33 +367,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 89.50617283950618,
+     "pct": 92.18106995884774,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 93.61263736263736,
+     "pct": 93.88736263736264,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 96.16336633663366,
+     "pct": 96.32838283828383,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 89.17695473251028,
+     "pct": 89.36213991769547,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 88.54733405875952,
+     "pct": 88.6851399076338,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -415,18 +415,18 @@
    "note": "沪市高股息",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 9.62,
-   "current_price": 3324.75,
+   "last": "2026-11-27",
+   "current_pe": 9.42,
+   "current_price": 3287.65,
    "price_start": 2174.15,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 99.87623762376238,
+   "primary_pct": 99.33993399339934,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -435,33 +435,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 99.38271604938271,
+     "pct": 96.70781893004116,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 99.79395604395604,
+     "pct": 98.9010989010989,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 99.87623762376238,
+     "pct": 99.33993399339934,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 99.15637860082305,
+     "pct": 98.70370370370371,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 93.06311207834604,
+     "pct": 91.45612605270307,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -483,18 +483,18 @@
    "note": "大盘蓝筹",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 15.0,
-   "current_price": 3793.155,
+   "last": "2026-11-27",
+   "current_pe": 15.16,
+   "current_price": 3911.201,
    "price_start": 2814.957,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 5798,
+   "price_n": 5803,
    "primary_window": "5年",
-   "primary_pct": 75.37128712871286,
+   "primary_pct": 76.89768976897689,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -503,33 +503,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 3.909465020576132,
+     "pct": 9.465020576131687,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 59.5467032967033,
+     "pct": 61.53846153846154,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 75.37128712871286,
+     "pct": 76.89768976897689,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 85.34979423868313,
+     "pct": 86.50205761316873,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 89.67627856365615,
+     "pct": 90.51888073892964,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -551,53 +551,53 @@
    "note": "A股小盘代表",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3496,
+   "n": 3501,
    "freq": "日",
    "first": "2012-06-29",
-   "last": "2026-11-20",
-   "current_pe": 22.79,
-   "current_price": 5648.63,
+   "last": "2026-11-27",
+   "current_pe": 24.08,
+   "current_price": 5982.91,
    "price_start": 3610.25,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5316,
+   "price_n": 5321,
    "primary_window": "5年",
-   "primary_pct": 33.04455445544555,
+   "primary_pct": 49.91749174917492,
    "primary_band": {
-    "label": "偏低",
-    "color": "#7cb342",
-    "lo": 20,
-    "hi": 40
+    "label": "中性",
+    "color": "#c9a227",
+    "lo": 40,
+    "hi": 60
    },
    "windows": {
     "1年": {
-     "pct": 0.205761316872428,
+     "pct": 2.674897119341564,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 26.03021978021978,
+     "pct": 30.631868131868135,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 33.04455445544555,
+     "pct": 49.91749174917492,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 22.757201646090536,
+     "pct": 36.172839506172835,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 31.35011441647597,
+     "pct": 40.616966580976865,
      "sufficient": true,
-     "n": 3496,
+     "n": 3501,
      "start": "2012-06-29"
     }
    },
@@ -619,53 +619,53 @@
    "note": "A股中盘代表",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 20.32,
-   "current_price": 6006.08,
+   "last": "2026-11-27",
+   "current_pe": 21.22,
+   "current_price": 6313.63,
    "price_start": 4574.48,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 57.79702970297029,
+   "primary_pct": 62.25247524752475,
    "primary_band": {
-    "label": "中性",
-    "color": "#c9a227",
-    "lo": 40,
-    "hi": 60
+    "label": "偏高",
+    "color": "#e07b39",
+    "lo": 60,
+    "hi": 80
    },
    "windows": {
     "1年": {
-     "pct": 0.205761316872428,
+     "pct": 3.909465020576132,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 29.73901098901099,
+     "pct": 37.15659340659341,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 57.79702970297029,
+     "pct": 62.25247524752475,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 45.94650205761317,
+     "pct": 53.39506172839506,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 30.508705114254624,
+     "pct": 35.57457212713936,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -687,18 +687,18 @@
    "note": "大中盘综合",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 14.09,
-   "current_price": 4299.17,
+   "last": "2026-11-27",
+   "current_pe": 14.37,
+   "current_price": 4442.79,
    "price_start": 3305.73,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 61.83993399339934,
+   "primary_pct": 69.80198019801979,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -707,33 +707,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 2.263374485596708,
+     "pct": 10.493827160493826,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 46.49725274725275,
+     "pct": 58.104395604395606,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 61.83993399339934,
+     "pct": 69.80198019801979,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 44.87654320987654,
+     "pct": 52.2633744855967,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 49.795973884657236,
+     "pct": 55.78647106764466,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -754,53 +754,53 @@
    "note": "电子行业",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 2798,
+   "n": 2803,
    "freq": "日",
    "first": "2015-05-20",
-   "last": "2026-11-20",
-   "current_pe": 27.67,
-   "current_price": 8619.55,
+   "last": "2026-11-27",
+   "current_pe": 30.45,
+   "current_price": 9397.87,
    "price_start": 7819.69,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5316,
+   "price_n": 5321,
    "primary_window": "5年",
-   "primary_pct": 19.71947194719472,
+   "primary_pct": 32.17821782178218,
    "primary_band": {
-    "label": "低估",
-    "color": "#1f9d55",
-    "lo": 0,
-    "hi": 20
+    "label": "偏低",
+    "color": "#7cb342",
+    "lo": 20,
+    "hi": 40
    },
    "windows": {
     "1年": {
-     "pct": 0.6172839506172839,
+     "pct": 7.20164609053498,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 3.4340659340659343,
+     "pct": 15.659340659340659,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 19.71947194719472,
+     "pct": 32.17821782178218,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 16.17283950617284,
+     "pct": 27.242798353909464,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 14.045746962115796,
+     "pct": 23.61755262219051,
      "sufficient": true,
-     "n": 2798,
+     "n": 2803,
      "start": "2015-05-20"
     }
    },
@@ -821,18 +821,18 @@
    "note": "A股高股息代表",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 9.41,
-   "current_price": 5529.78,
+   "last": "2026-11-27",
+   "current_pe": 9.24,
+   "current_price": 5483.72,
    "price_start": 3028.39,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 99.95874587458746,
+   "primary_pct": 99.5049504950495,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -841,33 +841,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 99.79423868312757,
+     "pct": 97.53086419753086,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 99.93131868131869,
+     "pct": 99.17582417582418,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 99.95874587458746,
+     "pct": 99.5049504950495,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 85.2880658436214,
+     "pct": 84.93827160493828,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 76.16974972796517,
+     "pct": 73.70279815267591,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -888,18 +888,18 @@
    "note": "主要消费行业",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 22.56,
-   "current_price": 13217.8,
+   "last": "2026-11-27",
+   "current_pe": 22.39,
+   "current_price": 13030.52,
    "price_start": 6440.3,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 48.226072607260726,
+   "primary_pct": 47.93729372937294,
    "primary_band": {
     "label": "中性",
     "color": "#c9a227",
@@ -908,33 +908,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 99.38271604938271,
+     "pct": 96.50205761316872,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 80.28846153846155,
+     "pct": 79.8076923076923,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 48.226072607260726,
+     "pct": 47.93729372937294,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 25.493827160493826,
+     "pct": 25.185185185185183,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 31.379216539717085,
+     "pct": 30.969845150774244,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -955,53 +955,53 @@
    "note": "信息技术行业",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 29.11,
-   "current_price": 7274.98,
+   "last": "2026-11-27",
+   "current_pe": 31.94,
+   "current_price": 7923.1,
    "price_start": 2955.24,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 10.107260726072607,
+   "primary_pct": 24.504950495049506,
    "primary_band": {
-    "label": "低估",
-    "color": "#1f9d55",
-    "lo": 0,
-    "hi": 20
+    "label": "偏低",
+    "color": "#7cb342",
+    "lo": 20,
+    "hi": 40
    },
    "windows": {
     "1年": {
-     "pct": 0.205761316872428,
+     "pct": 7.20164609053498,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 1.304945054945055,
+     "pct": 12.431318681318682,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 10.107260726072607,
+     "pct": 24.504950495049506,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 7.962962962962964,
+     "pct": 17.427983539094647,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 6.46082698585419,
+     "pct": 14.656343384949741,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -1022,18 +1022,18 @@
    "note": "医药行业",
    "series_label": "中证官方(日频)",
    "source": "csindex:pe_ttm",
-   "n": 3676,
+   "n": 3681,
    "freq": "日",
    "first": "2011-06-28",
-   "last": "2026-11-20",
-   "current_pe": 21.32,
-   "current_price": 8000.71,
+   "last": "2026-11-27",
+   "current_pe": 21.94,
+   "current_price": 8286.62,
    "price_start": 5618.05,
    "price_source": "csindex",
    "price_note": null,
-   "price_n": 5317,
+   "price_n": 5322,
    "primary_window": "5年",
-   "primary_pct": 1.0313531353135312,
+   "primary_pct": 5.2805280528052805,
    "primary_band": {
     "label": "低估",
     "color": "#1f9d55",
@@ -1042,33 +1042,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.205761316872428,
+     "pct": 6.378600823045268,
      "sufficient": true,
      "n": 243,
-     "start": "2025-11-20"
+     "start": "2025-11-27"
     },
     "3年": {
-     "pct": 1.7170329670329672,
+     "pct": 8.516483516483516,
      "sufficient": true,
      "n": 728,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 1.0313531353135312,
+     "pct": 5.2805280528052805,
      "sufficient": true,
      "n": 1212,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 0.51440329218107,
+     "pct": 2.633744855967078,
      "sufficient": true,
      "n": 2430,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 0.530467899891186,
+     "pct": 1.9288236892148873,
      "sufficient": true,
-     "n": 3676,
+     "n": 3681,
      "start": "2011-06-28"
     }
    },
@@ -1092,15 +1092,15 @@
    "n": 206,
    "freq": "月",
    "first": "2009-10-30",
-   "last": "2026-11-20",
-   "current_pe": 19.03,
-   "current_price": 2192.795,
+   "last": "2026-11-27",
+   "current_pe": 21.0,
+   "current_price": 2452.521,
    "price_start": 1369.058,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 3022,
+   "price_n": 3027,
    "primary_window": "5年",
-   "primary_pct": 0.819672131147541,
+   "primary_pct": 4.098360655737705,
    "primary_band": {
     "label": "低估",
     "color": "#1f9d55",
@@ -1109,31 +1109,31 @@
    },
    "windows": {
     "1年": {
-     "pct": 3.8461538461538463,
+     "pct": 11.538461538461538,
      "sufficient": true,
      "n": 13,
      "start": "2025-11-28"
     },
     "3年": {
-     "pct": 1.3513513513513513,
+     "pct": 6.756756756756757,
      "sufficient": true,
      "n": 37,
      "start": "2023-11-30"
     },
     "5年": {
-     "pct": 0.819672131147541,
+     "pct": 4.098360655737705,
      "sufficient": true,
      "n": 61,
      "start": "2021-11-30"
     },
     "10年": {
-     "pct": 0.4132231404958678,
+     "pct": 2.066115702479339,
      "sufficient": true,
      "n": 121,
      "start": "2016-11-30"
     },
     "全历史": {
-     "pct": 0.24271844660194172,
+     "pct": 1.2135922330097086,
      "sufficient": true,
      "n": 206,
      "start": "2009-10-30"
@@ -1157,16 +1157,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 25.08,
-   "current_price": 2212.127,
-   "price_start": 2152.602,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 27.451,
+   "current_price": 2443.964,
+   "price_start": 2166.045,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 4000,
+   "price_n": 4005,
    "primary_window": "5年",
-   "primary_pct": 5.232558139534884,
+   "primary_pct": 11.821705426356589,
    "primary_band": {
     "label": "低估",
     "color": "#1f9d55",
@@ -1175,34 +1175,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 4.807692307692308,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 8.598726114649681,
+     "pct": 18.789808917197455,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 5.232558139534884,
+     "pct": 11.821705426356589,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 2.616279069767442,
+     "pct": 5.910852713178294,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 2.616279069767442,
+     "pct": 5.910852713178294,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1223,16 +1223,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 18.488,
-   "current_price": 5577.734,
-   "price_start": 4878.5,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 19.001,
+   "current_price": 5820.108,
+   "price_start": 4935.765,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 5292,
+   "price_n": 5297,
    "primary_window": "5年",
-   "primary_pct": 66.08527131782945,
+   "primary_pct": 72.28682170542635,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -1241,34 +1241,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 8.653846153846153,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 44.26751592356688,
+     "pct": 54.45859872611465,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 66.08527131782945,
+     "pct": 72.28682170542635,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 59.59302325581395,
+     "pct": 66.56976744186046,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 59.59302325581395,
+     "pct": 66.56976744186046,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1356,14 +1356,14 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 11.362,
-   "current_price": 7906.549,
-   "price_start": 5089.126,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 11.144,
+   "current_price": 7902.853,
+   "price_start": 5231.901,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 3513,
+   "price_n": 3518,
    "primary_window": "5年",
    "primary_pct": 99.8062015503876,
    "primary_band": {
@@ -1377,31 +1377,31 @@
      "pct": 99.03846153846155,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
      "pct": 99.68152866242038,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
      "pct": 99.8062015503876,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 93.9922480620155,
+     "pct": 92.92635658914729,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 93.9922480620155,
+     "pct": 92.92635658914729,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1490,16 +1490,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 20.013,
-   "current_price": 4437.678,
-   "price_start": 3877.51,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 20.739,
+   "current_price": 4666.603,
+   "price_start": 3994.808,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 5058,
+   "price_n": 5063,
    "primary_window": "5年",
-   "primary_pct": 20.73643410852713,
+   "primary_pct": 26.550387596899228,
    "primary_band": {
     "label": "偏低",
     "color": "#7cb342",
@@ -1508,34 +1508,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 4.807692307692308,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 27.070063694267514,
+     "pct": 30.89171974522293,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 20.73643410852713,
+     "pct": 26.550387596899228,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 18.313953488372093,
+     "pct": 22.96511627906977,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 18.313953488372093,
+     "pct": 22.96511627906977,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1557,16 +1557,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 23.194,
-   "current_price": 10256.389,
-   "price_start": 10899.917,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 24.224,
+   "current_price": 10814.019,
+   "price_start": 11068.867,
    "price_source": "sina:cn",
    "price_note": null,
    "price_n": 6000,
    "primary_window": "5年",
-   "primary_pct": 23.837209302325583,
+   "primary_pct": 31.2015503875969,
    "primary_band": {
     "label": "偏低",
     "color": "#7cb342",
@@ -1575,34 +1575,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 4.807692307692308,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 28.980891719745223,
+     "pct": 30.89171974522293,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 23.837209302325583,
+     "pct": 31.2015503875969,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 20.63953488372093,
+     "pct": 30.13565891472868,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 20.63953488372093,
+     "pct": 30.13565891472868,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1623,52 +1623,52 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 15.486,
-   "current_price": 7380.306,
-   "price_start": 6491.218,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 15.36,
+   "current_price": 7365.893,
+   "price_start": 6776.728,
    "price_source": "sina:cn",
    "price_note": null,
-   "price_n": 5058,
+   "price_n": 5063,
    "primary_window": "5年",
-   "primary_pct": 42.44186046511628,
+   "primary_pct": 37.7906976744186,
    "primary_band": {
-    "label": "中性",
-    "color": "#c9a227",
-    "lo": 40,
-    "hi": 60
+    "label": "偏低",
+    "color": "#7cb342",
+    "lo": 20,
+    "hi": 40
    },
    "windows": {
     "1年": {
-     "pct": 14.423076923076922,
+     "pct": 10.576923076923077,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 54.45859872611465,
+     "pct": 50.0,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 42.44186046511628,
+     "pct": 37.7906976744186,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 38.468992248062015,
+     "pct": 35.36821705426357,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 38.468992248062015,
+     "pct": 35.36821705426357,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1697,7 +1697,7 @@
    "price_start": 1538.402,
    "price_source": "tencent",
    "price_note": null,
-   "price_n": 1669,
+   "price_n": 1674,
    "primary_window": "5年",
    "primary_pct": 77.35148514851485,
    "primary_band": {
@@ -1895,16 +1895,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 9.101,
-   "current_price": 7554.37,
-   "price_start": 9349.311,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 9.059,
+   "current_price": 7644.18,
+   "price_start": 9790.23,
    "price_source": "tencent",
    "price_note": null,
-   "price_n": 1741,
+   "price_n": 1742,
    "primary_window": "5年",
-   "primary_pct": 56.395348837209305,
+   "primary_pct": 55.62015503875969,
    "primary_band": {
     "label": "中性",
     "color": "#c9a227",
@@ -1913,34 +1913,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 2.8846153846153846,
+     "pct": 4.807692307692308,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 42.99363057324841,
+     "pct": 42.35668789808918,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 56.395348837209305,
+     "pct": 55.62015503875969,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 57.26744186046512,
+     "pct": 56.298449612403104,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 57.26744186046512,
+     "pct": 56.298449612403104,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -1961,16 +1961,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 10.183,
-   "current_price": 22410.8,
-   "price_start": 22344.209,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 10.153,
+   "current_price": 22694.77,
+   "price_start": 22723.449,
    "price_source": "tencent",
    "price_note": null,
-   "price_n": 1977,
+   "price_n": 1978,
    "primary_window": "5年",
-   "primary_pct": 57.17054263565892,
+   "primary_pct": 55.23255813953488,
    "primary_band": {
     "label": "中性",
     "color": "#c9a227",
@@ -1979,34 +1979,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 2.8846153846153846,
+     "pct": 0.9615384615384616,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 45.54140127388535,
+     "pct": 42.35668789808918,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 57.17054263565892,
+     "pct": 55.23255813953488,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 42.73255813953488,
+     "pct": 41.56976744186046,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 42.73255813953488,
+     "pct": 41.56976744186046,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2025,18 +2025,18 @@
    "note": "港股科技龙头（2020-07起）",
    "series_label": "蛋卷(周频)",
    "source": "danjuan:pe_history",
-   "n": 327,
+   "n": 328,
    "freq": "周",
    "first": "2020-07-27",
-   "last": "2026-11-20",
-   "current_pe": 16.71,
-   "current_price": 3511.14,
+   "last": "2026-11-27",
+   "current_pe": 16.817,
+   "current_price": 3637.88,
    "price_start": 6774.78,
    "price_source": "tencent",
    "price_note": null,
-   "price_n": 1557,
+   "price_n": 1562,
    "primary_window": "5年",
-   "primary_pct": 2.5193798449612403,
+   "primary_pct": 2.9069767441860463,
    "primary_band": {
     "label": "低估",
     "color": "#1f9d55",
@@ -2045,33 +2045,33 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 2.8846153846153846,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 4.140127388535031,
+     "pct": 4.777070063694268,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 2.5193798449612403,
+     "pct": 2.9069767441860463,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 1.9877675840978593,
+     "pct": 2.2865853658536586,
      "sufficient": true,
-     "n": 327,
+     "n": 328,
      "start": "2020-07-27"
     },
     "全历史": {
-     "pct": 1.9877675840978593,
+     "pct": 2.2865853658536586,
      "sufficient": true,
-     "n": 327,
+     "n": 328,
      "start": "2020-07-27"
     }
    },
@@ -2093,52 +2093,52 @@
    "source": "danjuan:pe_history",
    "n": 515,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 15.112,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 15.512,
    "current_price": null,
    "price_start": null,
    "price_source": null,
    "price_note": null,
    "price_n": 0,
    "primary_window": "5年",
-   "primary_pct": 55.62015503875969,
+   "primary_pct": 62.98449612403101,
    "primary_band": {
-    "label": "中性",
-    "color": "#c9a227",
-    "lo": 40,
-    "hi": 60
+    "label": "偏高",
+    "color": "#e07b39",
+    "lo": 60,
+    "hi": 80
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 2.8846153846153846,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 32.802547770700635,
+     "pct": 40.445859872611464,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 55.62015503875969,
+     "pct": 62.98449612403101,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 56.601941747572816,
+     "pct": 63.980582524271846,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 56.601941747572816,
+     "pct": 63.980582524271846,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2161,16 +2161,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 8.903,
-   "current_price": 1.304,
-   "price_start": 1.231,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 8.84,
+   "current_price": 1.325,
+   "price_start": 1.261,
    "price_source": "sina:cn",
    "price_note": "ETF代理：sz159920（华夏恒生ETF）",
-   "price_n": 3421,
+   "price_n": 3426,
    "primary_window": "5年",
-   "primary_pct": 56.395348837209305,
+   "primary_pct": 55.23255813953488,
    "primary_band": {
     "label": "中性",
     "color": "#c9a227",
@@ -2179,34 +2179,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 6.730769230769231,
+     "pct": 4.807692307692308,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 44.26751592356688,
+     "pct": 42.99363057324841,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 56.395348837209305,
+     "pct": 55.23255813953488,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 42.53875968992248,
+     "pct": 40.79457364341085,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 42.53875968992248,
+     "pct": 40.79457364341085,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2225,11 +2225,11 @@
    "note": "港股新经济（2018-11起，暂无价格源）",
    "series_label": "蛋卷(周频)",
    "source": "danjuan:pe_history",
-   "n": 413,
+   "n": 414,
    "freq": "周",
    "first": "2018-11-21",
-   "last": "2026-11-20",
-   "current_pe": 17.637,
+   "last": "2026-11-27",
+   "current_pe": 17.663,
    "current_price": null,
    "price_start": null,
    "price_source": null,
@@ -2248,30 +2248,30 @@
      "pct": 0.9615384615384616,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
      "pct": 2.8662420382165608,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
      "pct": 1.744186046511628,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 1.331719128329298,
+     "pct": 1.328502415458937,
      "sufficient": true,
-     "n": 413,
+     "n": 414,
      "start": "2018-11-21"
     },
     "全历史": {
-     "pct": 1.331719128329298,
+     "pct": 1.328502415458937,
      "sufficient": true,
-     "n": 413,
+     "n": 414,
      "start": "2018-11-21"
     }
    },
@@ -2295,16 +2295,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 22.372,
-   "current_price": 6910.39,
-   "price_start": 2181.9,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 22.451,
+   "current_price": 7297.49,
+   "price_start": 2213.35,
    "price_source": "tencent",
    "price_note": null,
    "price_n": 2000,
    "primary_window": "5年",
-   "primary_pct": 20.348837209302324,
+   "primary_pct": 21.124031007751938,
    "primary_band": {
     "label": "偏低",
     "color": "#7cb342",
@@ -2313,34 +2313,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 0.9615384615384616,
+     "pct": 2.8846153846153846,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 0.3184713375796179,
+     "pct": 0.9554140127388535,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 20.348837209302324,
+     "pct": 21.124031007751938,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 22.189922480620154,
+     "pct": 22.96511627906977,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 22.189922480620154,
+     "pct": 22.96511627906977,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2362,16 +2362,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 7.076,
-   "current_price": 60.98,
-   "price_start": 106.82,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 6.96,
+   "current_price": 63.98,
+   "price_start": 107.1,
    "price_source": "sina:us",
    "price_note": "ETF代理：SPYV（SPDR 标普500价值ETF）",
-   "price_n": 5506,
+   "price_n": 5510,
    "primary_window": "5年",
-   "primary_pct": 78.10077519379846,
+   "primary_pct": 73.83720930232558,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -2380,34 +2380,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 24.03846153846154,
+     "pct": 10.576923076923077,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 64.01273885350318,
+     "pct": 57.00636942675159,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 78.10077519379846,
+     "pct": 73.83720930232558,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 68.7015503875969,
+     "pct": 65.40697674418605,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 68.7015503875969,
+     "pct": 65.40697674418605,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2428,16 +2428,16 @@
    "source": "danjuan:pe_history",
    "n": 515,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 11.968,
-   "current_price": 58.77,
-   "price_start": 53.63,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 11.608,
+   "current_price": 61.07,
+   "price_start": 53.89,
    "price_source": "sina:us",
    "price_note": "ETF代理：NOBL（ProShares 标普红利贵族ETF）",
-   "price_n": 2926,
+   "price_n": 2930,
    "primary_window": "5年",
-   "primary_pct": 99.8062015503876,
+   "primary_pct": 98.64341085271317,
    "primary_band": {
     "label": "高估",
     "color": "#d64545",
@@ -2446,34 +2446,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 99.03846153846155,
+     "pct": 93.26923076923077,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 99.68152866242038,
+     "pct": 97.77070063694268,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 99.8062015503876,
+     "pct": 98.64341085271317,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 99.90291262135922,
+     "pct": 99.32038834951456,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 99.90291262135922,
+     "pct": 99.32038834951456,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2494,16 +2494,16 @@
    "source": "danjuan:pe_history",
    "n": 516,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
+   "first": "2016-11-28",
+   "last": "2026-11-27",
    "current_pe": 15.642,
-   "current_price": 77.51,
-   "price_start": 25.6,
+   "current_price": 82.34,
+   "price_start": 25.87,
    "price_source": "sina:us",
    "price_note": "ETF代理：SPHQ（Invesco 标普500质量ETF）",
-   "price_n": 4113,
+   "price_n": 4117,
    "primary_window": "5年",
-   "primary_pct": 56.201550387596896,
+   "primary_pct": 56.395348837209305,
    "primary_band": {
     "label": "中性",
     "color": "#c9a227",
@@ -2515,31 +2515,31 @@
      "pct": 50.0,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 69.42675159235668,
+     "pct": 69.10828025477707,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 56.201550387596896,
+     "pct": 56.395348837209305,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 49.41860465116279,
+     "pct": 49.51550387596899,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 49.41860465116279,
+     "pct": 49.51550387596899,
      "sufficient": true,
      "n": 516,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2560,16 +2560,16 @@
    "source": "danjuan:pe_history",
    "n": 514,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 25.459,
-   "current_price": 25028.98,
-   "price_start": 4808.04,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 25.145,
+   "current_price": 26726.39,
+   "price_start": 4870.02,
    "price_source": "tencent",
    "price_note": null,
-   "price_n": 1401,
+   "price_n": 1402,
    "primary_window": "5年",
-   "primary_pct": 9.14396887159533,
+   "primary_pct": 7.587548638132295,
    "primary_band": {
     "label": "低估",
     "color": "#1f9d55",
@@ -2581,31 +2581,31 @@
      "pct": 0.9615384615384616,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
      "pct": 0.3184713375796179,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 9.14396887159533,
+     "pct": 7.587548638132295,
      "sufficient": true,
      "n": 257,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 14.688715953307394,
+     "pct": 12.54863813229572,
      "sufficient": true,
      "n": 514,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 14.688715953307394,
+     "pct": 12.54863813229572,
      "sufficient": true,
      "n": 514,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2624,16 +2624,16 @@
    "note": "美国蓝筹30家（无PE源）",
    "series_label": "仅指数点位（无PE源）",
    "source": "price:sina:us",
-   "n": 5761,
+   "n": 5765,
    "freq": "日",
    "first": "2004-01-02",
-   "last": "2026-11-20",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 48147.33,
+   "current_price": 50774.94,
    "price_start": 10409.85,
    "price_source": "sina:us",
    "price_note": null,
-   "price_n": 5761,
+   "price_n": 5765,
    "primary_window": null,
    "primary_pct": null,
    "primary_band": null,
@@ -2658,16 +2658,16 @@
    "source": "danjuan:pe_history",
    "n": 515,
    "freq": "周",
-   "first": "2016-11-21",
-   "last": "2026-11-20",
-   "current_pe": 18.429,
-   "current_price": 24802.78,
-   "price_start": 13942.87,
+   "first": "2016-11-28",
+   "last": "2026-11-27",
+   "current_pe": 18.344,
+   "current_price": 25441.24,
+   "price_start": 13940.93,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
    "primary_window": "5年",
-   "primary_pct": 78.48837209302324,
+   "primary_pct": 76.55038759689923,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -2676,34 +2676,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 49.03846153846153,
+     "pct": 43.269230769230774,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 64.64968152866241,
+     "pct": 61.46496815286624,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 78.48837209302324,
+     "pct": 76.55038759689923,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 62.62135922330098,
+     "pct": 61.262135922330096,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     },
     "全历史": {
-     "pct": 62.62135922330098,
+     "pct": 61.262135922330096,
      "sufficient": true,
      "n": 515,
-     "start": "2016-11-21"
+     "start": "2016-11-28"
     }
    },
    "series_ids": [
@@ -2724,11 +2724,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-14",
-   "last": "2026-11-20",
+   "first": "2022-12-21",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 48703.72,
-   "price_start": 24573.93,
+   "current_price": 49275.6,
+   "price_start": 24111.97,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2756,11 +2756,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-29",
-   "last": "2026-11-20",
+   "first": "2023-01-05",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 5941.95,
-   "price_start": 3850.07,
+   "current_price": 6089.21,
+   "price_start": 3959.48,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2788,11 +2788,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-22",
-   "last": "2026-11-20",
+   "first": "2022-12-30",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 7927.75,
-   "price_start": 6517.97,
+   "current_price": 8156.09,
+   "price_start": 6473.76,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2820,11 +2820,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-07",
-   "last": "2026-11-20",
+   "first": "2022-12-14",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 10346.34,
-   "price_start": 7489.19,
+   "current_price": 10698.81,
+   "price_start": 7495.93,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2852,11 +2852,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-22",
-   "last": "2026-11-20",
+   "first": "2022-12-30",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 1066.15,
-   "price_start": 700.4,
+   "current_price": 1096.68,
+   "price_start": 689.01,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2884,11 +2884,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-30",
-   "last": "2026-11-20",
+   "first": "2023-01-06",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 18873.09,
-   "price_start": 8229.1,
+   "current_price": 19386.59,
+   "price_start": 8701.1,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -2916,16 +2916,16 @@
    "source": "danjuan:pe_history",
    "n": 548,
    "freq": "周",
-   "first": "2016-11-20",
-   "last": "2026-11-20",
-   "current_pe": 37.66,
-   "current_price": 52.9,
-   "price_start": 26.11,
+   "first": "2016-11-27",
+   "last": "2026-11-27",
+   "current_pe": 38.408,
+   "current_price": 52.77,
+   "price_start": 26.45,
    "price_source": "sina:us",
    "price_note": "ETF代理：INDA（iShares MSCI印度ETF，跟踪同一指数）",
-   "price_n": 3720,
+   "price_n": 3724,
    "primary_window": "5年",
-   "primary_pct": 62.5968992248062,
+   "primary_pct": 68.02325581395348,
    "primary_band": {
     "label": "偏高",
     "color": "#e07b39",
@@ -2934,34 +2934,34 @@
    },
    "windows": {
     "1年": {
-     "pct": 74.03846153846155,
+     "pct": 79.8076923076923,
      "sufficient": true,
      "n": 52,
-     "start": "2025-11-24"
+     "start": "2025-12-01"
     },
     "3年": {
-     "pct": 38.53503184713376,
+     "pct": 47.452229299363054,
      "sufficient": true,
      "n": 157,
-     "start": "2023-11-20"
+     "start": "2023-11-27"
     },
     "5年": {
-     "pct": 62.5968992248062,
+     "pct": 68.02325581395348,
      "sufficient": true,
      "n": 258,
-     "start": "2021-11-22"
+     "start": "2021-11-29"
     },
     "10年": {
-     "pct": 82.3905109489051,
+     "pct": 84.94525547445255,
      "sufficient": true,
      "n": 548,
-     "start": "2016-11-20"
+     "start": "2016-11-27"
     },
     "全历史": {
-     "pct": 82.3905109489051,
+     "pct": 84.94525547445255,
      "sufficient": true,
      "n": 548,
-     "start": "2016-11-20"
+     "start": "2016-11-27"
     }
    },
    "series_ids": [
@@ -2982,11 +2982,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-10-04",
-   "last": "2026-11-20",
+   "first": "2022-10-12",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 36033.29,
-   "price_start": 13576.52,
+   "current_price": 39308.08,
+   "price_start": 13081.24,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -3014,11 +3014,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-11-08",
-   "last": "2026-11-20",
+   "first": "2022-11-14",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 56436.65,
-   "price_start": 27872.109,
+   "current_price": 58711.11,
+   "price_start": 27963.471,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -3046,11 +3046,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-12-20",
-   "last": "2026-11-20",
+   "first": "2022-12-29",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 8592.6,
-   "price_start": 7024.3,
+   "current_price": 8833.6,
+   "price_start": 7020.1,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
@@ -3078,11 +3078,11 @@
    "source": "price:sina:gi",
    "n": 1000,
    "freq": "日",
-   "first": "2022-10-27",
-   "last": "2026-11-20",
+   "first": "2022-11-03",
+   "last": "2026-11-27",
    "current_pe": null,
-   "current_price": 4869.96,
-   "price_start": 2288.78,
+   "current_price": 4915.68,
+   "price_start": 2329.17,
    "price_source": "sina:gi",
    "price_note": null,
    "price_n": 1000,
